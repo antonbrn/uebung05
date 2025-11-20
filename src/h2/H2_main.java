@@ -22,7 +22,7 @@ public class H2_main {
 			i++;
 		}
 
-		System.out.println(digits + "\n");
+		System.out.println("Anzahl: " + digits + "\n");
 		print(a);
 	}
 
